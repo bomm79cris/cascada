@@ -1,0 +1,28 @@
+{
+  "nombre": "Aseguramiento de la Calidad del Software (SQA)",
+  "proposito": "Proporcionar una seguridad objetiva de que los productos de software y los procesos del ciclo de vida cumplen con los requisitos de calidad establecidos y los planes definidos.",
+  "autor": "Ing. Elena Rostova",
+  "resultados_esperados": [
+    "Plan de Aseguramiento de la Calidad (SQAP) documentado y aprobado.",
+    "Informes de auditorías de procesos y revisiones de productos realizados.",
+    "Registro y seguimiento de acciones correctivas hasta su cierre formal."
+  ],
+  "actividades": [
+    {
+      "nombre_actividad": "Auditoría de Procesos",
+      "tareas": [
+        "Verificar que el equipo de desarrollo siga la metodología y estándares acordados.",
+        "Evaluar la conformidad de las entregas frente a los criterios de aceptación.",
+        "Identificar desviaciones en los procesos y proponer oportunidades de mejora."
+      ]
+    },
+    {
+      "nombre_actividad": "Control de Calidad del Producto",
+      "tareas": [
+        "Revisar los resultados de las pruebas de software (unitarias, integración y sistema).",
+        "Validar la calidad y cobertura del código mediante herramientas de análisis estático.",
+        "Certificar que los artefactos técnicos cumplen con los checklists de entrega antes del despliegue."
+      ]
+    }
+  ]
+}
